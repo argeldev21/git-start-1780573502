@@ -1,8 +1,11 @@
 ﻿# my-git-lab
 
-Repository per il lab Git & GitHub Fundamentals.
+Repository per il lab Git \& GitHub Fundamentals.
 
 Greetings: Hello world
 
 TODO: documentare la procedura di setup
-Greetings: Hello from the lab
+Greetings: Bonjour du laboratoire
+
+
+
